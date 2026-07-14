@@ -11,7 +11,7 @@ A small, customizable "link in bio" style personal page built with Express and E
 
 ## Set up your environment variables
  
-Copy the example env file to create your own local `.env`:
+Copy the example env file to create your own local `.env`: (alternatively, create a new `.env` file)
  
 ```bash
 cp example.env .env
