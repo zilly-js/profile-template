@@ -1,3 +1,5 @@
+[![Deploy on Bot-Hosting](https://bot-hosting.net/assets/deploy-badge.svg)](https://bot-hosting.net/deploy?source=template&template=link-in-bio-template)
+
 # Link Card Template
  
 A small, customizable "link in bio" style personal page built with Express and EJS, styled with a dark theme.
