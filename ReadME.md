@@ -1,4 +1,4 @@
-[![Deploy on Bot-Hosting](https://bot-hosting.net/assets/deploy-badge.svg)](https://bot-hosting.net/deploy?source=template&template=link-in-bio-template)
+[![Deploy on Bot-Hosting](https://bot-hosting.net/assets/deploy-badge.svg)](https://bot-hosting.net/deploy?source=template&template=link-in-bio-template&aff=zillyjs)
 
 # Link Card Template
  
